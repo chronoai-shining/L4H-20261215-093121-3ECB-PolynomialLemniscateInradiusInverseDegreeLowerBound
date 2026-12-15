@@ -1,0 +1,73 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "等号允许单位圆周根，重复下标取相同根保留重数。",
+      "clause": "polynomials",
+      "conclusion": "对所有允许根列求值覆盖所有允许多项式，重排保持乘积。",
+      "definitions": "根列的线性因子乘积首一且次数为 n，复多项式分解给出反向表示。",
+      "dependencies": "用到复数上的线性因子分解以及交换乘法下的有限乘积。",
+      "hypotheses": "每个根均须满足 ‖zᵢ‖≤1，正次数由外层目标施加。",
+      "nonvacuity": "对任意正次数，全零根列对应允许的首一多项式 wⁿ。",
+      "quantifiers": "给定正次数 n，根条件对 Fin n 中每个下标成立。",
+      "scope_and_credit": "此定义来自 1958 年原刊第 125 页式（1）及第 134 页第 3 题的根条件。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "模等于一的点位于被排除的水平集，任一根的取值为零。",
+      "clause": "sublevel",
+      "conclusion": "谓词的范数严格小于一，正好给出原文 E(f) 的成员条件。",
+      "definitions": "有限复数乘积是 f(w)，其复范数等于原文绝对值。",
+      "dependencies": "复数范数、有限乘积及多项式连续性给出严格开集。",
+      "hypotheses": "乘积使用给定根列逐项计算，闭单位盘限制作用于根。",
+      "nonvacuity": "正次数有根，连续性使该根附近包含正半径开盘。",
+      "quantifiers": "集合的成员变量 w 遍历整个复平面，根列在取值时固定。",
+      "scope_and_credit": "E(f) 取自原刊第 125 页式（1）之后所定义的点集。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "较小闭盘可置于任一可用开盘之内，两种半径上确界相同。",
+      "clause": "inradius",
+      "conclusion": "所得半径上确界是单个多项式的内半径，根心见证也计入。",
+      "definitions": "复平面的 Metric.ball 以距离严格小于 r 定义，sSup 对可用半径求上确界。",
+      "dependencies": "复平面距离、三角不等式和实数的有界上确界支撑定义。",
+      "hypotheses": "半径须为正且整盘包含于严格次水平集，圆心可在复平面任意选取。",
+      "nonvacuity": "根附近有正半径开盘。因 |w|≥2 时每个因子的模至少为一，E⊆B(0,2)，盘半径有上界。",
+      "quantifiers": "每个正实半径各自存在一个复圆心，该开盘内的每一点均须属于 E。",
+      "scope_and_credit": "保留原刊的不受限圆心，推论 2.4 提供其中一种可用圆心。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "重复表示同一多项式保持值集合，定义也适用于一次多项式。",
+      "clause": "degree-infimum",
+      "conclusion": "下确界给出所有允许多项式共享的内半径下界，可传递统一估计。",
+      "definitions": "sInf 集合包含且仅包含每个允许根列所得的单多项式内半径。",
+      "dependencies": "先以复根分解识别值集合，再使用实数的有界下确界。",
+      "hypotheses": "根约束逐个施加，正次数来自使用该定义的外层目标。",
+      "nonvacuity": "全零根列给出内半径一，内半径均非负，值集合非空且有下界。",
+      "quantifiers": "固定 n 后对该次数的全体允许根列取所有内半径值。",
+      "scope_and_credit": "这个下确界落实原刊的保证半径，也对应 Geng–Qiu 式（1.1）的 Rₙ。",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "n=1 纳入全称量词，n=0 被排除，严格关系在所有纳入次数保持。",
+      "clause": "strict-uniform-bound",
+      "conclusion": "Kitamura 的统一非严格下界传入下确界后，取 c=(log 2)/2 得到严格不等式。",
+      "definitions": "c/(n : ℝ) 使用正次数的实数强制转换，右侧是该度数的保证半径。",
+      "dependencies": "将逐多项式的共同下界传到下确界，再用正数除法保持严格顺序。",
+      "hypotheses": "n>0 保证分母为正，且根条件已纳入保证半径的下确界。",
+      "nonvacuity": "log 2>0 确保所取常数为正，每个正次数的样本集合都含 wⁿ。",
+      "quantifiers": "先存在实常数 c>0，再对每个正自然数 n 断言下界。",
+      "scope_and_credit": "原刊第二问的统一严格下界也直接由 Geng–Qiu 推论 2.4 以 c=log 2 得到。",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "e91ed2d1473dacf7052e02ba5b3e689c64864a1e2cce853a3b84ba9376fd44f6",
+  "repository": "lean4human/L4H-20261215-093121-3ECB-PolynomialLemniscateInradiusInverseDegreeLowerBound",
+  "reviewer_operation": "site-review-g0cOmg35e0PvcvZEQYgHiU0v_g4WSCuwaJB4BvJ4P4M",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "第 125 页式（1）和第 134 页第 3 题确定首一多项式、闭单位根盘、严格次水平集与保证半径。开盘可缩成较小的闭盘，故开闭盘的半径上确界相同。若 ρₙ>c/n，取其间的任一半径便对每个多项式有同一半径的内盘。反之，共同可用的半径 rₙ>c/n 给出 ρₙ≥rₙ。这样固定第二问的真假，且无需假设极值取到。",
+  "source_digest": "becf1f3fb19f736a0f971037317c705462d7693b9ac05f6ec0818337c5f34f91",
+  "target_id": "proposition"
+}
