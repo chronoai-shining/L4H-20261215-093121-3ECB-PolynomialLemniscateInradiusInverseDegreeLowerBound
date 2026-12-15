@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261215-093121-3ECB-PolynomialLemniscateInradiusInverseDegreeLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "2b2768e2c0569437c3ef1815bdac9904fc8a6fe4c705691a9910929df1d165b9",
+      "source": {
+        "revision": "20d5965ae3c16588eb43087e5bccbe02ff76f686",
+        "path": "README.md",
+        "sha256": "31dc9c57c7a9016ae53e8b94af12a6eb7534267f25848bddb8bef1d3b5b13925",
+        "authors": [
+          "Paul Erdős",
+          "Fritz Herzog",
+          "George Piranian"
+        ],
+        "locator": "Erdős, Herzog and Piranian, Metric properties of polynomials, §4, p. 134, Problem 3, second question.",
+        "prior_credit": "Liam Price announced the inverse-degree bound. Nat Sothanaphan explained the product proof, Thomas Bloom stated the matched-product inequality, and Kenta Kitamura formalized the bound. Geng and Qiu published a complete written account in their preprint, Corollary 2.4."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist an absolute constant $c>0$ such that $\\rho_n>c/n$ for every integer $n\\geq 1$?",
+          "title": "Erdős, Herzog and Piranian’s uniform inradius bound for polynomial sublevel sets",
+          "value": "This target tests whether one positive coefficient works at every degree and for every allowed placement of the roots."
+        },
+        "zh": {
+          "statement": "是否存在绝对常数 $c>0$，使 $\\rho_n>c/n$ 对每个整数 $n\\geq 1$ 都成立？",
+          "title": "Erdős、Herzog 和 Piranian 的多项式次水平集内半径下界问题",
+          "value": "这一命题检验同一个正常数能否适用于全部正次数与所有允许的根配置。"
+        }
+      }
+    }
+  }
 }
