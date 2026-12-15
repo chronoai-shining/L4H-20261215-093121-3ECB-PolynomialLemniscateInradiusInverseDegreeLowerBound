@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "2b2768e2c0569437c3ef1815bdac9904fc8a6fe4c705691a9910929df1d165b9",
-      "source": {
-        "revision": "b8619f1505ddb738b1b1d1f2190d550297b7c594",
-        "path": "README.md",
-        "sha256": "becf1f3fb19f736a0f971037317c705462d7693b9ac05f6ec0818337c5f34f91",
-        "authors": [
-          "Paul Erdős",
-          "Fritz Herzog",
-          "George Piranian"
-        ],
-        "locator": "Erdős, Herzog and Piranian, Metric properties of polynomials, §4, p. 134, Problem 3, second question.",
-        "prior_credit": "Liam Price announced the inverse-degree bound. Nat Sothanaphan explained the product proof, Thomas Bloom stated the matched-product inequality, and Kenta Kitamura formalized the bound. Geng and Qiu published a complete written account in their preprint, Corollary 2.4."
-      },
       "reading": {
         "en": {
           "statement": "Does there exist an absolute constant $c>0$ such that $\\rho_n>c/n$ for every integer $n\\geq 1$?",
@@ -37,7 +23,45 @@
           "title": "Erdős、Herzog 和 Piranian 的多项式次水平集内半径下界问题",
           "value": "这一命题检验同一个正常数能否适用于全部正次数与所有允许的根配置。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "一次情形的内半径为一，单位圆周上的根和重根均予保留，次水平集与圆盘采用严格不等式。",
+        "correspondence": {
+          "conclusion": "存在一个正实数 c，对每个正次数都成立 c/n<ρₙ。",
+          "correspondence": "复数有限根列对应首一多项式，Metric.ball、sSup 和 sInf 分别对应开盘、单多项式内半径和度数保证半径。",
+          "definitions": "首一根乘积定义严格次水平集。实半径先按任意圆心取上确界，再对全部允许根列取下确界。",
+          "hypotheses": "次数为正整数，每个复根的模至多为一，根按重数计。",
+          "reviewer": "site-review-g0cOmg35e0PvcvZEQYgHiU0v_g4WSCuwaJB4BvJ4P4M",
+          "scope": "审核覆盖原刊第二问以及已有证明对冻结目标的数学蕴含，第一问的精确渐近行为另有目标。",
+          "source_statement": "原刊第 134 页第 3 题第二问询问是否存在统一正系数，使保证半径严格大于该系数除以次数。"
+        },
+        "dependencies": "冻结目标仅导入 Mathlib。Kitamura 的固定源文件及 Geng–Qiu 推论提供独立的数学依据。",
+        "domains": "次数为正自然数，根、圆心和圆盘内的点属于复平面，半径和系数取实数。",
+        "evidence": {
+          "audit_sha256": "a09212c262efd813ae9387211178bfce08ce49e7cf5830f9a366134cf04d42e2",
+          "owner_pull_request": 1,
+          "proposal_sha256": "e91ed2d1473dacf7052e02ba5b3e689c64864a1e2cce853a3b84ba9376fd44f6"
+        },
+        "nonvacuity": "每个正次数有全零根列，每个根由连续性给出正半径内盘。所有允许次水平集都落在开圆盘 B(0,2) 内。",
+        "preparer": "site-publication-b8619f1505ddb738b1b1d1f2190d550297b7c594",
+        "reviewer": "site-review-g0cOmg35e0PvcvZEQYgHiU0v_g4WSCuwaJB4BvJ4P4M",
+        "source_sha256": "becf1f3fb19f736a0f971037317c705462d7693b9ac05f6ec0818337c5f34f91",
+        "target_digest": "2b2768e2c0569437c3ef1815bdac9904fc8a6fe4c705691a9910929df1d165b9"
+      },
+      "source": {
+        "authors": [
+          "Paul Erdős",
+          "Fritz Herzog",
+          "George Piranian"
+        ],
+        "locator": "Erdős, Herzog and Piranian, Metric properties of polynomials, §4, p. 134, Problem 3, second question.",
+        "path": "README.md",
+        "prior_credit": "Liam Price announced the inverse-degree bound. Nat Sothanaphan explained the product proof, Thomas Bloom stated the matched-product inequality, and Kenta Kitamura formalized the bound. Geng and Qiu published a complete written account in their preprint, Corollary 2.4.",
+        "revision": "b8619f1505ddb738b1b1d1f2190d550297b7c594",
+        "sha256": "becf1f3fb19f736a0f971037317c705462d7693b9ac05f6ec0818337c5f34f91"
+      },
+      "state": "ready",
+      "target_digest": "2b2768e2c0569437c3ef1815bdac9904fc8a6fe4c705691a9910929df1d165b9"
     }
   }
 }
